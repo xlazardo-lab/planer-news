@@ -1,7 +1,66 @@
-{"date":"2026-12-07","updated":"2026-12-07T10:26:37+01:00","items":[
-{"topic":"Tech","title":"Hacker legen LG-Akkuwerke lahm","published":"2026-12-07","url":"https://www.handelsblatt.com/unternehmen/industrie/hackerangriff-lg-stoppt-weltweite-batterieproduktion/100275515.html","source":"Handelsblatt","points":["LG Energy Solution stoppt die Produktion weltweit","Angriff am Sonntagmorgen entdeckt, Netzwerke abgeschaltet","Neustart offen, Täter unbekannt"]},
-{"topic":"Welt","title":"Israel tötet Hamas-Militärchef","published":"2026-12-06","url":"https://www.zdfheute.de/politik/ausland/gazastreifen-hamas-militaerchef-israel-nahost-100.html","source":"ZDFheute","points":["Nafez Sabih stirbt bei Luftangriff in Gaza-Stadt","Hamas bestätigt seinen Tod","Laut Agentur Wafa sechs Tote und zehn Verletzte"]},
-{"topic":"Welt","title":"Rüstungsfirmen mit Rekordumsatz","published":"2026-12-07","url":"https://www.zdfheute.de/politik/sipri-bericht-rekord-ruestungsindustrie-umsaetze-deutschland-welt-100.html","source":"ZDFheute","points":["Top 100 setzten 2025 laut Sipri 766 Mrd. Dollar um","Europas Firmen: plus 13 % auf 182 Mrd. Dollar","Palantir und Anduril erstmals in den Top 100"]},
-{"topic":"KI","title":"OpenAI meldet Mathe-Durchbruch","published":"2026-12-06","url":"https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/","source":"The Decoder","points":["KI soll verallgemeinerte Poincaré-Vermutung widerlegt haben","Ein Beweisweg wohl formal in Lean bestätigt","Unabhängige Prüfung steht noch aus"]},
-{"topic":"KI","title":"KI-Detektor patzt bei Mischtext","published":"2026-12-06","url":"https://the-decoder.de/ki-detektor-pangram-versagt-ausgerechnet-dort-wo-menschen-und-ki-zusammenarbeiten/","source":"The Decoder","points":["Pangram erkennt nur rund 65 % der Mensch-KI-Texte richtig","Rund 28 % gelten fälschlich als rein menschlich","Firmenchef warnt selbst vor blindem Vertrauen"]}
-]}
+{
+ "date": "2026-12-08",
+ "updated": "2026-12-08T06:28:08+01:00",
+ "items": [
+  {
+   "topic": "DE",
+   "title": "Rentenreform auf 2027 vertagt",
+   "published": "2026-12-08",
+   "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html",
+   "source": "ZDFheute",
+   "points": [
+    "Merz wollte den Kabinettsbeschluss noch vor Weihnachten",
+    "Streitpunkt: abschlagsfreie Rente nach 45 Versicherungsjahren",
+    "Kapitalrente soll laut Regierungskreisen trotzdem 2028 starten"
+   ]
+  },
+  {
+   "topic": "DE",
+   "title": "Audi will 12.500 Stellen kürzen",
+   "published": "2026-12-07",
+   "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html",
+   "source": "ZDFheute",
+   "points": [
+    "Laut Betriebsrat zusätzlich zu 7.500 schon vereinbarten Stellen",
+    "Grundentgelte sollen demnach um bis zu 20 Prozent sinken",
+    "Audi bestätigt Gespräche über ein Paket, aber nicht die Zahl"
+   ]
+  },
+  {
+   "topic": "KI",
+   "title": "Metas KI-Agent Muse startet",
+   "published": "2026-12-07",
+   "url": "https://www.trendingtopics.eu/meta-muse-europa-ki-training/",
+   "source": "Trending Topics",
+   "points": [
+    "In Deutschland ab 18 per App, Web und WhatsApp, Basis kostenlos",
+    "Erledigt E-Mails, Formulare, Buchungen und Käufe nach Freigabe",
+    "KI-Training laut Bericht voreingestellt, Widerspruch möglich"
+   ]
+  },
+  {
+   "topic": "Welt",
+   "title": "Paris plant mehr Studienplätze",
+   "published": "2026-12-07",
+   "url": "https://de.euronews.com/2026/12/07/60000-studienplatze-frankreich-protest",
+   "source": "Euronews",
+   "points": [
+    "60.000 neue Plätze nach Protesten, Kosten 2 Milliarden Euro",
+    "100.000 zusätzliche Stipendien für das kommende Jahr angekündigt",
+    "Eingangsklassen am Gymnasium künftig höchstens 28 Schüler"
+   ]
+  },
+  {
+   "topic": "DE",
+   "title": "Mordurteil gegen „White Tiger“",
+   "published": "2026-12-07",
+   "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-urteil-im-white-tiger-prozess-padokrimineller-wegen-mordes-zu-neuneinhalb-jahren-haft-verurteilt-16376474.html",
+   "source": "Tagesspiegel",
+   "points": [
+    "Landgericht Hamburg verhängt neuneinhalb Jahre Haft",
+    "22-Jähriger in 204 Fällen schuldig, Taten übers Internet",
+    "Über 30 Kinder und Jugendliche aus mehreren Ländern als Opfer"
+   ]
+  }
+ ]
+}
