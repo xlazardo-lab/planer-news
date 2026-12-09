@@ -1,66 +1,7 @@
-{
- "date": "2026-12-08",
- "updated": "2026-12-08T06:28:08+01:00",
- "items": [
-  {
-   "topic": "DE",
-   "title": "Rentenreform auf 2027 vertagt",
-   "published": "2026-12-08",
-   "url": "https://www.zdfheute.de/politik/deutschland/rente-reform-verschoben-schwarz-rote-koalition-100.html",
-   "source": "ZDFheute",
-   "points": [
-    "Merz wollte den Kabinettsbeschluss noch vor Weihnachten",
-    "Streitpunkt: abschlagsfreie Rente nach 45 Versicherungsjahren",
-    "Kapitalrente soll laut Regierungskreisen trotzdem 2028 starten"
-   ]
-  },
-  {
-   "topic": "DE",
-   "title": "Audi will 12.500 Stellen kürzen",
-   "published": "2026-12-07",
-   "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html",
-   "source": "ZDFheute",
-   "points": [
-    "Laut Betriebsrat zusätzlich zu 7.500 schon vereinbarten Stellen",
-    "Grundentgelte sollen demnach um bis zu 20 Prozent sinken",
-    "Audi bestätigt Gespräche über ein Paket, aber nicht die Zahl"
-   ]
-  },
-  {
-   "topic": "KI",
-   "title": "Metas KI-Agent Muse startet",
-   "published": "2026-12-07",
-   "url": "https://www.trendingtopics.eu/meta-muse-europa-ki-training/",
-   "source": "Trending Topics",
-   "points": [
-    "In Deutschland ab 18 per App, Web und WhatsApp, Basis kostenlos",
-    "Erledigt E-Mails, Formulare, Buchungen und Käufe nach Freigabe",
-    "KI-Training laut Bericht voreingestellt, Widerspruch möglich"
-   ]
-  },
-  {
-   "topic": "Welt",
-   "title": "Paris plant mehr Studienplätze",
-   "published": "2026-12-07",
-   "url": "https://de.euronews.com/2026/12/07/60000-studienplatze-frankreich-protest",
-   "source": "Euronews",
-   "points": [
-    "60.000 neue Plätze nach Protesten, Kosten 2 Milliarden Euro",
-    "100.000 zusätzliche Stipendien für das kommende Jahr angekündigt",
-    "Eingangsklassen am Gymnasium künftig höchstens 28 Schüler"
-   ]
-  },
-  {
-   "topic": "DE",
-   "title": "Mordurteil gegen „White Tiger“",
-   "published": "2026-12-07",
-   "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-urteil-im-white-tiger-prozess-padokrimineller-wegen-mordes-zu-neuneinhalb-jahren-haft-verurteilt-16376474.html",
-   "source": "Tagesspiegel",
-   "points": [
-    "Landgericht Hamburg verhängt neuneinhalb Jahre Haft",
-    "22-Jähriger in 204 Fällen schuldig, Taten übers Internet",
-    "Über 30 Kinder und Jugendliche aus mehreren Ländern als Opfer"
-   ]
-  }
- ]
-}
+{"date":"2026-12-09","updated":"2026-12-09T06:40:00+01:00","items":[
+{"topic":"DE","title":"AfD stellt ersten Regierungschef","published":"2026-12-08","url":"https://www.zdfheute.de/politik/deutschland/siegmund-wahl-sachsen-anhalt-landtag-100.html","source":"ZDF","points":["Ulrich Siegmund in Sachsen-Anhalt zum Ministerpräsidenten gewählt","44 Stimmen, fünf mehr als die AfD-Fraktion hat","Ex-CDUler Kurth wird Finanzminister, Mohring Staatssekretär"]},
+{"topic":"Schule","title":"Erster AfD-Bildungsminister","published":"2026-12-08","url":"https://www.news4teachers.de/2026/12/erster-afd-bildungsminister-will-kinder-ohne-deutschkenntnisse-aus-regelklassen-heraushalten/","source":"News4teachers","points":["Martin Reichardt wird Bildungsminister in Sachsen-Anhalt","Will Kinder ohne Deutschkenntnisse aus Regelklassen fernhalten","AfD-Programm sieht Abkehr von der Inklusion vor"]},
+{"topic":"KI","title":"Claude-Verbot für Kryptoanalyse","published":"2026-12-08","url":"https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/","source":"The Decoder","points":["Anthropic untersagt Nutzung von Claude zum Knacken von Kryptografie","Filter aktiv für Opus 5.5, Fable 5.2 und Mythos 5.2","Auslöser: Bericht über gefundene Lücke bei elliptischen Kurven"]},
+{"topic":"Welt","title":"Frankreich baut acht neue AKW","published":"2026-12-08","url":"https://taz.de/Kernkraft-in-Frankreich/!6237112/","source":"taz","points":["Macron kündigt acht EPR2-Reaktoren an vier Standorten an","Atomkraft liefert rund 68 Prozent des französischen Stroms","Für sechs 2022 angekündigte Reaktoren fehlt noch die Finanzierung"]},
+{"topic":"Tech","title":"Google bringt Nano Banana 3","published":"2026-12-08","url":"https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/","source":"The Decoder","points":["Bildmodell zerlegt Motive in 3 bis 6 bearbeitbare Ebenen","Export als transparente PNGs und geschichtete SVGs","Start weltweit in Gemini-App, Suche, Adobe Firefly und Figma"]}
+]}
